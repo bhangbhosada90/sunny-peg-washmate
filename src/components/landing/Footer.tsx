@@ -14,7 +14,7 @@ const linkClass = "text-sm text-muted-foreground transition-colors hover:text-fo
 
 export function Footer() {
   return (
-    <footer className="border-t border-border bg-card">
+    <footer>
       <div className={cn(container, "grid gap-10 py-14 md:grid-cols-[minmax(0,1.4fr)_auto_auto] md:gap-20")}>
         <div>
           <Link to="/" hash="home" aria-label="WashMate home" className="text-navy">

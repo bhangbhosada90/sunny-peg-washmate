@@ -92,7 +92,8 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
-:root {
+:root,
+.on-light {
   --radius: 0.875rem;
   --background: oklch(0.931 0 0);
   --foreground: oklch(0.204 0 0);
@@ -179,13 +180,33 @@
   --sidebar-ring: oklch(0.551 0.027 264.364);
 }
 
+/* Charcoal surfaces: nav, hero, footer. Wrap light content inside in .on-light. */
+.on-dark {
+  --background: oklch(0.247 0.004 265);
+  --foreground: oklch(1 0 0);
+  --card: oklch(0.3 0.004 265);
+  --card-foreground: oklch(1 0 0);
+  --muted: oklch(1 0 0 / 8%);
+  --muted-foreground: oklch(0.8 0 0);
+  --navy: oklch(1 0 0);
+  --navy-foreground: oklch(0.204 0 0);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 20%);
+  --ring: oklch(0.918 0.19 119);
+}
+
+.on-dark,
+.on-light {
+  color: var(--foreground);
+}
+
 @layer base {
   * {
     border-color: var(--color-border);
   }
 
   body {
-    background-color: var(--color-background);
+    background-color: var(--dash-charcoal);
     color: var(--color-foreground);
   }
 }

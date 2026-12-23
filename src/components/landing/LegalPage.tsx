@@ -8,7 +8,7 @@ import { container } from "./ui";
 
 export function LegalPage({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <div className="flex min-h-screen flex-col bg-background">
+    <div className="on-dark flex min-h-screen flex-col bg-background">
       <Navbar />
       <main className={cn(container, "max-w-3xl flex-1 py-16 sm:py-24")}>
         <Link

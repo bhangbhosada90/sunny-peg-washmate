@@ -314,7 +314,7 @@ const notifications: {
 
 export function Clothesline({ className }: { className?: string }) {
   return (
-    <div className={cn("relative", className)}>
+    <div className={cn("on-light relative", className)}>
       <div className="overflow-hidden rounded-3xl border border-border bg-linear-to-b from-sky to-background">
         <Illustration />
       </div>

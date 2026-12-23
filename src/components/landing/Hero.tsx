@@ -16,7 +16,7 @@ export function Hero() {
         <div>
           <p className={eyebrow}>Smarter laundry management</p>
           <h1 className="mt-5 font-display text-[2.5rem] font-extrabold leading-[1.08] tracking-tight text-navy text-balance sm:text-5xl lg:text-[3.5rem]">
-            Your Laundry Business, <span className="bg-linear-to-t from-primary from-40% to-transparent to-40% box-decoration-clone px-1">Under One Roof.</span>
+            Your Laundry Business, <span className="text-primary">Under One Roof.</span>
           </h1>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg">
             From the first customer order to the final pickup, manage your entire laundry business
