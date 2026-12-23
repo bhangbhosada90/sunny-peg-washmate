@@ -128,7 +128,7 @@ function RevenuePanel() {
 
 function DashboardMock() {
   return (
-    <div className="overflow-hidden rounded-[28px] bg-dash-charcoal p-2 font-display text-dash-ink shadow-lift sm:p-2.5">
+    <div className="overflow-hidden rounded-[28px] border border-border bg-dash-deep p-2 font-display text-dash-ink shadow-lift sm:p-2.5">
       <div className="grid md:grid-cols-[200px_minmax(0,1fr)]">
         <aside className="hidden flex-col px-3 py-5 md:flex">
           <div className="flex items-center gap-2 px-2 text-dash-card">

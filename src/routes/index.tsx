@@ -34,14 +34,12 @@ function Index() {
       <Navbar />
       <main>
         <Hero />
-        <div className="on-light mx-2 overflow-hidden rounded-[28px] bg-background sm:mx-3 sm:rounded-[40px]">
-          <ValueStrip />
-          <Features />
-          <HowItWorks />
-          <DashboardPreview />
-          <CallToAction />
-          <EarlyAccess />
-        </div>
+        <ValueStrip />
+        <Features />
+        <HowItWorks />
+        <DashboardPreview />
+        <CallToAction />
+        <EarlyAccess />
       </main>
       <Footer />
     </div>
