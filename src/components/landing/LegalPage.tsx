@@ -13,7 +13,7 @@ export function LegalPage({ title, children }: { title: string; children: ReactN
       <main className={cn(container, "max-w-3xl flex-1 py-16 sm:py-24")}>
         <Link
           to="/"
-          className="inline-flex items-center gap-2 text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
+          className="inline-flex items-center gap-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
         >
           <ArrowLeft className="size-4" />
           Back to home

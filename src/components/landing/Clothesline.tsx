@@ -113,8 +113,8 @@ function Towel() {
         <rect x={-40} y={-5} width={80} height={162} rx={5} fill="url(#wm-towel)" stroke="#D3C09B" />
       </g>
       <rect x={-40} y={-5} width={80} height={9} rx={4.5} fill="#fff" opacity={0.4} />
-      <rect x={-40} y={116} width={80} height={7} fill="#0D9488" opacity={0.5} />
-      <rect x={-40} y={128} width={80} height={3} fill="#0D9488" opacity={0.32} />
+      <rect x={-40} y={116} width={80} height={7} fill="#9C8CE8" opacity={0.5} />
+      <rect x={-40} y={128} width={80} height={3} fill="#9C8CE8" opacity={0.32} />
       <g fill="none" stroke="#CDB98F" strokeLinecap="round" opacity={0.6}>
         <path d="M-18 8 Q-13 60 -20 110" />
         <path d="M16 8 Q22 64 14 110" />
@@ -199,7 +199,7 @@ function Illustration() {
     >
       <defs>
         <filter id="wm-shadow" x="-30%" y="-20%" width="160%" height="150%">
-          <feDropShadow dx="0" dy="8" stdDeviation="7" floodColor="#102A43" floodOpacity="0.16" />
+          <feDropShadow dx="0" dy="8" stdDeviation="7" floodColor="#171717" floodOpacity="0.16" />
         </filter>
         <filter id="wm-cloud" x="-20%" y="-40%" width="140%" height="180%">
           <feGaussianBlur stdDeviation="14" />
@@ -245,9 +245,9 @@ function Illustration() {
       {/* soft clouds */}
       <g filter="url(#wm-cloud)">
         <ellipse cx={560} cy={52} rx={130} ry={26} fill="#fff" opacity={0.8} />
-        <ellipse cx={110} cy={440} rx={150} ry={52} fill="#CFE3F0" opacity={0.85} />
-        <ellipse cx={250} cy={470} rx={150} ry={40} fill="#DCEBF4" />
-        <ellipse cx={590} cy={446} rx={170} ry={56} fill="#CFE3F0" opacity={0.85} />
+        <ellipse cx={110} cy={440} rx={150} ry={52} fill="#DDD5FA" opacity={0.85} />
+        <ellipse cx={250} cy={470} rx={150} ry={40} fill="#E8E2FF" />
+        <ellipse cx={590} cy={446} rx={170} ry={56} fill="#DDD5FA" opacity={0.85} />
         <ellipse cx={170} cy={410} rx={90} ry={30} fill="#fff" opacity={0.9} />
         <ellipse cx={610} cy={404} rx={100} ry={30} fill="#fff" opacity={0.9} />
       </g>

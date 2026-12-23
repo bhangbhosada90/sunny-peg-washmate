@@ -54,7 +54,7 @@ export function Navbar() {
           <Link
             to="/"
             hash="early-access"
-            className="rounded-lg px-4 py-2 text-sm font-semibold text-navy transition-colors hover:text-primary"
+            className="rounded-lg px-4 py-2 text-sm font-semibold text-navy transition-opacity hover:opacity-70"
           >
             Login
           </Link>
@@ -99,7 +99,7 @@ export function Navbar() {
                 to="/"
                 hash="early-access"
                 onClick={() => setOpen(false)}
-                className="inline-flex h-12 items-center justify-center rounded-lg border border-border bg-card text-[15px] font-semibold text-navy"
+                className="inline-flex h-12 items-center justify-center rounded-full border border-border bg-card text-[15px] font-semibold text-navy"
               >
                 Login
               </Link>

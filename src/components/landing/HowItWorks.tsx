@@ -33,7 +33,7 @@ export function HowItWorks() {
           {/* connector: vertical on mobile, horizontal on desktop */}
           <span
             aria-hidden="true"
-            className="absolute bottom-6 left-6 top-6 border-l border-dashed border-primary/40 md:bottom-auto md:left-[16.66%] md:right-[16.66%] md:top-6 md:border-l-0 md:border-t"
+            className="absolute bottom-6 left-6 top-6 border-l border-dashed border-foreground/25 md:bottom-auto md:left-[16.66%] md:right-[16.66%] md:top-6 md:border-l-0 md:border-t"
           />
           {steps.map((step, index) => (
             <li key={step.number}>
@@ -41,7 +41,7 @@ export function HowItWorks() {
                 delay={index * 120}
                 className="relative grid grid-cols-[auto_minmax(0,1fr)] gap-5 md:block md:text-center"
               >
-                <span className="inline-flex size-12 items-center justify-center rounded-full border border-primary/30 bg-secondary font-display text-sm font-extrabold text-secondary-foreground md:mx-auto">
+                <span className="inline-flex size-12 items-center justify-center rounded-full bg-secondary font-display text-sm font-extrabold text-secondary-foreground md:mx-auto">
                   {step.number}
                 </span>
                 <div className="min-w-0 md:mt-6">

@@ -42,7 +42,7 @@ const features: { icon: LucideIcon; title: string; text: string }[] = [
 
 export function FeatureCard({ icon: Icon, title, text }: (typeof features)[number]) {
   return (
-    <article className="group h-full rounded-2xl border border-border bg-card p-7 transition duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-soft">
+    <article className="group h-full rounded-2xl border border-border bg-card p-7 transition duration-300 hover:-translate-y-1 hover:shadow-soft">
       <span className="inline-flex size-11 items-center justify-center rounded-xl bg-secondary text-secondary-foreground transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
         <Icon className="size-5" strokeWidth={1.75} />
       </span>

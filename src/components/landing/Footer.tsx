@@ -10,7 +10,7 @@ const product = [
   { label: "Contact", hash: "early-access" },
 ];
 
-const linkClass = "text-sm text-muted-foreground transition-colors hover:text-primary";
+const linkClass = "text-sm text-muted-foreground transition-colors hover:text-foreground";
 
 export function Footer() {
   return (
