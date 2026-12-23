@@ -31,7 +31,8 @@ use the editor.
 
 ## Project rules
 
-- Landing page sections live as one component each in `src/components/landing/`, composed in `src/routes/index.tsx`; shared class strings are in `ui.ts`. Why: keeps the marketing page modular and easy to extend.
-- The hero clothesline is a hand-drawn inline SVG (`Clothesline.tsx`), garments placed along one rope curve by x position. Why: it is the brand's signature visual and must stay crisp at every size.
+- Landing page sections live as one component each in `src/components/landing/`, composed in `src/routes/index.jsx`; shared class strings are in `ui.js`. Why: keeps the marketing page modular and easy to extend.
+- The hero clothesline is a hand-drawn inline SVG (`Clothesline.jsx`), garments placed along one rope curve by x position. Why: it is the brand's signature visual and must stay crisp at every size.
 - No backend, sign-in or dashboard routes until the user asks for them. Why: the user scoped this stage to the public landing page only.
 - Dark and light surfaces are token scopes in `src/styles.css`: wrap a charcoal area in `.on-dark` and light content nested inside it in `.on-light`; components keep using semantic classes. Why: one set of components works on both surfaces without per-component colour overrides.
+- The codebase is plain JavaScript (`.js`/`.jsx`) on Vite with TanStack Start: never add `.ts`/`.tsx` files, type annotations or the `typescript` package; `jsconfig.json` holds the `@/*` alias and the route tree is generated as `src/routeTree.gen.js`. Why: the user asked for JavaScript only, no TypeScript.
