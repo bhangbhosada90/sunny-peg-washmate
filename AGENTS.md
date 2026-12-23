@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Landing page sections live as one component each in `src/components/landing/`, composed in `src/routes/index.tsx`; shared class strings are in `ui.ts`. Why: keeps the marketing page modular and easy to extend.
+- The hero clothesline is a hand-drawn inline SVG (`Clothesline.tsx`), garments placed along one rope curve by x position. Why: it is the brand's signature visual and must stay crisp at every size.
+- No backend, sign-in or dashboard routes until the user asks for them. Why: the user scoped this stage to the public landing page only.
